@@ -8,7 +8,7 @@
 
 Name:           %(echo %real_name | tr '_' '-')
 Epoch:          1
-Version:        13.4.59
+Version:        13.5.37
 Release:        1%{?dist}
 Summary:        CUDA Compiler (NVCC)
 License:        CUDA Toolkit
@@ -87,6 +87,9 @@ sed -i \
 %{_includedir}/fatbinary_section.h
 
 %changelog
+* Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.37-1
+- Update to 13.5.37.
+
 * Tue Sep 29 2026 Simone Caronni <negativo17@gmail.com> - 1:13.4.59-1
 - Update to 13.4.59.
 
