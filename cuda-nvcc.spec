@@ -22,7 +22,7 @@ Source3:        nvcc.profile
 Conflicts:      %{name}-%{major_package_version} < %{?epoch:%{epoch}:}%{version}-%{release}
 
 # CUDA 13.0 does not support GCC 16+:
-%if 0%{?fedora} >= 44
+%if 0%{?fedora} >= 46
 Requires:       cuda-gcc
 %else
 # But it supports GCC 14, so obsolete the wrapper in case of an upgrade:
@@ -89,6 +89,7 @@ sed -i \
 %changelog
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.37-1
 - Update to 13.5.37.
+- Drop cuda-gcc for Fedora >= 47.
 
 * Tue Sep 29 2026 Simone Caronni <negativo17@gmail.com> - 1:13.4.59-1
 - Update to 13.4.59.
