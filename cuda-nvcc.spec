@@ -8,7 +8,7 @@
 
 Name:           %(echo %real_name | tr '_' '-')
 Epoch:          1
-Version:        13.5.37
+Version:        13.5.79
 Release:        1%{?dist}
 Summary:        CUDA Compiler (NVCC)
 License:        CUDA Toolkit
@@ -87,6 +87,9 @@ sed -i \
 %{_includedir}/fatbinary_section.h
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.79-1
+- Update to 13.5.79.
+
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.37-1
 - Update to 13.5.37.
 - Drop cuda-gcc for Fedora >= 47.
